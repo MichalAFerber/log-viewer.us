@@ -25,8 +25,8 @@ scrolling** — so even a multi-hundred-megabyte log stays smooth. It's a
 - #️⃣ **Line numbers** kept from the original file, so a match's position is
   always clear.
 - ☰ **Family menu** · 🫥 **auto-hiding header** · 🎨 **pick any background color**.
-- 🪶 **One file, no build, no dependencies** — `index.html` is self-contained,
-  works offline, even from `file://`.
+- 🪶 **No build, no dependencies** — `index.html` and `app.js` are self-contained and
+  work offline, even from `file://`.
 - 📊 **Privacy-friendly analytics** — self-hosted, cookieless
   [Plausible](https://plausible.io/); your logs never leave your device.
 
@@ -36,8 +36,9 @@ scrolling** — so even a multi-hundred-megabyte log stays smooth. It's a
 
 ## Quick start
 
-**Just open it.** Download [`index.html`](index.html), double-click it — no
-server, no build, no internet needed.
+**Just open it.** Download this repository (**Code → Download ZIP**), unzip it, and
+double-click `index.html` — no server, no build, no internet needed. Keep `app.js`
+beside `index.html`; the page needs both. Or serve the folder:
 
 ```sh
 python3 -m http.server 8080   # then open http://localhost:8080
@@ -52,7 +53,8 @@ domain **log-viewer.us** under the project's Custom domains tab.
 
 ## How it works
 
-Everything is in [`index.html`](index.html) — **no third-party libraries.** The
+The page is in [`index.html`](index.html) and the app logic is in [`app.js`](app.js) — **no
+third-party libraries.** The
 file is split into lines once; each line is classified by a level regex; a
 windowed renderer keeps only the on-screen rows (plus a small overscan) in the
 DOM and repositions them on scroll, so memory and layout stay flat regardless of

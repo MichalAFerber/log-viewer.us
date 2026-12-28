@@ -1,0 +1,2 @@
+2026-12-27 10:00:00 INFO start
+2026-12-27 10:00:01 ERROR failed https://partner.example/deal?for=jane-roe
